@@ -157,6 +157,38 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Girraffic",
+      href: "https://girraffic.com",
+      dates: "",
+      active: true,
+      description: [
+        "A banner-design SaaS with an in-browser editor: 15 customizable templates rendered live in three formats (landscape /square / story), with per-element text/color editing, brand colors, and PNG/JPEG export.",
+        "Built templates as sandboxed, hot-swappable assets - each is a static HTML + metadata.json pair driven by a shared runtime that applies edits inside a preview iframe via postMessage, so new templates drop in without touching app code.",
+        "Passwordless auth backend in .NET 8 (Dapper + raw SQL on PostgreSQL): magic-link login with hashed single-use tokens, BCrypt password fallback, server-side sessions via middleware, Redis-backed rate limiting, and Serilog structured logging shipped to Axiom.",
+      ],
+      technologies: [
+        "Next.js",
+        "Tailwind CSS",
+        "Tanstack Query",
+        "Zustand",
+        ".NET",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "Docker",
+        "Railway",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://girraffic.com",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/girraffic.png",
+      video: "",
+    },
+    {
       title: "SignalScout",
       href: "https://signalscout-development.up.railway.app/",
       dates: "",
